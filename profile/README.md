@@ -2,6 +2,8 @@
 
 *Preserving a language. Building its future.*
 
+**[openlezgi.org](https://openlezgi.org)** · [Data & Core](https://github.com/openlezgi/data) · [Contact](mailto:openlezgi@gmail.com)
+
 ## About
 
 OpenLezgi is an independent, open-source initiative dedicated to the preservation, documentation, and digital advancement of the Lezgian language.
@@ -38,17 +40,17 @@ A future in which Lezgian is not only preserved as a cultural heritage but activ
 
 **Responsibility** — We respect intellectual property, contributor privacy, informed consent, and the cultural significance of the language.
 
-## Planned Projects
+## Projects
 
-| Project | Description |
-|---|---|
-| OpenLezgi Data | Structured linguistic datasets and corpora |
-| OpenLezgi API | Public access to linguistic resources |
-| OpenLezgi Translate | Multilingual machine translation |
-| OpenLezgi Dictionary | Comprehensive digital dictionary |
-| OpenLezgi Core | Language-processing libraries and tools |
-| OpenLezgi Speech | Speech recognition and synthesis |
-| OpenLezgi Learn | Educational resources and applications |
+| Project | Description | Status |
+|---|---|---|
+| [OpenLezgi Data](https://github.com/openlezgi/data) | Structured linguistic datasets, source registries, and corpora | In development |
+| OpenLezgi Core | Language-processing libraries, normalization, and search tools | Working prototype |
+| OpenLezgi Dictionary | Searchable dictionary with regional variety support | Local prototype |
+| OpenLezgi API | Programmatic access to linguistic resources | Local prototype |
+| OpenLezgi Translate | Multilingual machine translation | Planned |
+| OpenLezgi Speech | Speech recognition and synthesis | Planned |
+| OpenLezgi Learn | Educational resources and applications | Planned |
 
 ## Contributing
 
@@ -58,11 +60,29 @@ Contributions may include linguistic data, translations, pronunciation recording
 
 ## Project Status
 
-OpenLezgi is currently in its foundational stage, focusing on linguistic research, data collection, standardization, and infrastructure design.
+Founded in 2026, OpenLezgi has established its initial linguistic data infrastructure and developed a working local dictionary platform.
+
+- 13 registered linguistic sources, including lexical, grammatical, dialectal, corpus, and speech resources.
+- 5,726 imported lexical observations and 7,502 lexical candidates, representing 3,063 distinct normalized written search keys.
+- 1,734 semantic concepts and 1,821 indexed English glosses.
+- A draft data specification, Unicode normalization tools, a reusable TypeScript library, and a local REST API and dictionary website.
+- 56 passing automated tests and a version-specific, license-aware export pipeline.
+
+These figures describe our development dataset, not a verified or publicly released dictionary. Linguistic verification, Russian and Azerbaijani coverage, licensing clearance, and public deployment remain priorities.
+
+## Founder & Maintainer
+
+OpenLezgi was founded by [Huseyn Gaflanov](https://github.com/huseyngaflanov), founder and lead developer. The initiative is designed to grow into a collaborative, community-driven project, welcoming contributions from across the Lezgian-speaking community and beyond.
+
+## Contact
+
+- Website: [openlezgi.org](https://openlezgi.org) (official domain; public platform in development)
+- Email: [openlezgi@gmail.com](mailto:openlezgi@gmail.com)
+- GitHub: [@openlezgi](https://github.com/openlezgi)
 
 ## Licensing
 
-Software and linguistic datasets will be distributed under appropriate open licenses. Individual resources may be subject to additional licensing conditions.
+Software and eligible linguistic datasets will be distributed under appropriate open licenses. Third-party materials remain subject to their original licensing terms and attribution requirements. OpenLezgi preserves source provenance and separates local development data from material approved for public redistribution.
 
 ---
 
